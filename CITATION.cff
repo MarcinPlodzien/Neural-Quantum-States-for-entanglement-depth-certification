@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite our paper."
+title: "Neural quantum states for entanglement depth certification from randomized Pauli measurements"
+type: software
+
+authors:
+  - family-names: "Płodzień"
+    given-names: "Marcin"
+    email: "marcin.plodzien@qilimanjaro.tech"
+    affiliation: "Qilimanjaro Quantum Tech, Carrer de Veneçuela 74, 08019 Barcelona, Spain"
+
+date-released: "2025-12-14"
+license: "Apache-2.0"
+
+preferred-citation:
+  type: article
+  title: "Neural quantum states for entanglement depth certification from randomized Pauli measurements"
+  authors:
+    - family-names: "Płodzień"
+      given-names: "Marcin"
+  date: "2025-12-14"
